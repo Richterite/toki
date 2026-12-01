@@ -1,0 +1,43 @@
+name: kanji_ocr
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_rust_bridge: 2.13.0
+  rust_lib_kanji_ocr:
+    path: rust_builder
+  path_provider: ^2.1.2
+  camera: ^0.12.2
+  google_mlkit_text_recognition: ^0.17.1
+  material_ui: ^1.11.1
+  image_picker: ^1.2.4
+  flutter_tts: ^4.2.5
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.16.1
+  integration_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/toki_icon.png"
+  adaptive_icon_background: "#FAFAFA"
+  adaptive_icon_foreground: "assets/icon/toki_icon_foreground.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/dictionary.db
