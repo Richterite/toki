@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Android adaptive foreground: mark scaled to ~65% to sit inside the 66/108dp safe zone -->
+  <g transform="translate(512 512) scale(0.65) translate(-512 -512)">
+    <text x="512" y="512" text-anchor="middle" dominant-baseline="central"
+          font-family="'Hiragino Mincho ProN', 'Hiragino Sans', serif" font-weight="bold"
+          font-size="560" fill="#18181B">解</text>
+    <path fill="none" stroke="#E5484D" stroke-width="24" stroke-linecap="square"
+          d="M150 320V150H320 M704 150H874V320 M874 704V874H704 M320 874H150V704"/>
+  </g>
+</svg>
