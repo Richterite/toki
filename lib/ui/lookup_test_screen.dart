@@ -42,7 +42,7 @@ class _LookupTestScreenState extends State<LookupTestScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Lookup test')),
+      appBar: AppBar(title: const Text('Lookup')),
       body: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
